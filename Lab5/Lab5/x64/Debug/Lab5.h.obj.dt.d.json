@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\женя\\desktop\\ооп_лаби_\\lab5\\lab5\\lab5.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\женя\\desktop\\ооп_лаби_\\lab5\\lab5\\resource.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
