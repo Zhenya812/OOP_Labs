@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\женя\\desktop\\lab6\\object2\\object2.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\женя\\desktop\\lab6\\object2\\resource.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
