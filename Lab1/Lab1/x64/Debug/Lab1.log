@@ -1,0 +1,40 @@
+﻿  Lab1.cpp
+  module1.cpp
+C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\module1.h(3,9): warning C4005: IDD_DIALOG_MOD1: изменение макроопределения
+  (компиляция исходного файла "Lab1.cpp")
+      C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\Resource.h(16,9):
+      см. предыдущее определение "IDD_DIALOG_MOD1"
+  
+C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\module1.h(4,9): warning C4005: IDC_EDIT_TEXT1: изменение макроопределения
+  (компиляция исходного файла "Lab1.cpp")
+      C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\Resource.h(18,9):
+      см. предыдущее определение "IDC_EDIT_TEXT1"
+  
+C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\module2.h(3,9): warning C4005: IDD_DIALOG_MOD2: изменение макроопределения
+  (компиляция исходного файла "Lab1.cpp")
+      C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\Resource.h(17,9):
+      см. предыдущее определение "IDD_DIALOG_MOD2"
+  
+C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\module2.h(4,9): warning C4005: IDC_SCROLLBAR1: изменение макроопределения
+  (компиляция исходного файла "Lab1.cpp")
+      C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\Resource.h(20,9):
+      см. предыдущее определение "IDC_SCROLLBAR1"
+  
+C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\module2.h(5,9): warning C4005: IDC_STATIC_VAL: изменение макроопределения
+  (компиляция исходного файла "Lab1.cpp")
+      C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\Lab1\Resource.h(19,9):
+      см. предыдущее определение "IDC_STATIC_VAL"
+  
+  module2.cpp
+  Создание кода...
+module1.h(3): warning RC4005: 'IDD_DIALOG_MOD1' : redefinition
+  
+module1.h(4): warning RC4005: 'IDC_EDIT_TEXT1' : redefinition
+  
+module2.h(3): warning RC4005: 'IDD_DIALOG_MOD2' : redefinition
+  
+module2.h(4): warning RC4005: 'IDC_SCROLLBAR1' : redefinition
+  
+module2.h(5): warning RC4005: 'IDC_STATIC_VAL' : redefinition
+  
+  Lab1.vcxproj -> C:\Users\Женя\Desktop\ООП_ЛАБИ_\Lab1\x64\Debug\Lab1.exe
